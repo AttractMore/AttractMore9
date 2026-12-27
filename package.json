@@ -9,7 +9,6 @@
   "main": "index.js",
   "scripts": {
     "dev": "tinacms dev -c \"hugo server -D\"",
-    "build": "tinacms build && hugo",
     "test": "sass assets/scss:assets/css --no-source-map --style=compressed && hugo serve",
     "testtina": "sass assets/scss:assets/css --no-source-map --style=compressed && tinacms dev -c \"hugo server -D\""
   },
